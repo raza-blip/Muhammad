@@ -1,0 +1,73 @@
+{
+  "icp": {
+    "jobTitles": [
+      "CTO",
+      "VP of Engineering",
+      "Head of IT",
+      "Engineering Manager",
+      "Director of Technology"
+    ],
+    "industries": [
+      "Software",
+      "Technology",
+      "SaaS",
+      "IT Services",
+      "Artificial Intelligence"
+    ],
+    "companySizes": [
+      "10-50",
+      "50-200",
+      "200-500",
+      "1000+"
+    ],
+    "locations": [
+      "US",
+      "United States",
+      "UK",
+      "United Kingdom",
+      "Canada",
+      "London",
+      "New York",
+      "San Francisco"
+    ],
+    "keywords": [
+      "hiring",
+      "engineering team",
+      "software engineer",
+      "development team",
+      "looking for"
+    ],
+    "signalPhrases": [
+      "raised funding",
+      "secured Series A",
+      "RFP",
+      "migrating to",
+      "scaling up",
+      "expanding operations"
+    ],
+    "competitors": [
+      "Salesforce",
+      "HubSpot"
+    ]
+  },
+  "googleOauth": {
+    "clientId": "",
+    "clientSecret": "",
+    "accessToken": "",
+    "refreshToken": "",
+    "expiry": ""
+  },
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "username": "",
+    "password": "",
+    "useSsl": true,
+    "fromEmail": "",
+    "toEmail": ""
+  },
+  "syncState": {
+    "lastSyncTime": "Never",
+    "lastDigestDate": "Never"
+  }
+}
